@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="id"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Buttermie: Donat Rasa Indomie | Pesan Sekarang</title>
+<meta name="description" content="Buttermie, kolaborasi ikonik Butter Baby x Indomie. Donat selembut awan ketemu gurihnya Indomie—scroll buat intip rasanya.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<!-- PIXEL: tempel kode dasar Meta Pixel / Google Tag di sini, tepat sebelum </head> (ganti {PIXEL_ID} dan {TAG_ID} dengan ID asli) -->
+</head><body>
+<nav class="nav">
+  <img src="images/logo.png" width="120" height="40" alt="Butter Baby" onerror="this.replaceWith('Butter Baby')">
+  <div class="links"><a class="active hide-sm" href="#atas">Beranda</a><a href="#harga">Menu</a><a href="#ulasan">Ulasan</a></div>
+  <a class="btn" href="menu.html?kategori=buttermie">Pesan Sekarang</a>
+</nav><main class="wrap" id="atas">
+ <div class="bento">
+  <!-- BLOK 1: HERO (headline = janji iklan, subheadline, CTA, 1 visual) -->
+  <section class="card hero reveal">
+    <div class="txt">
+      <span class="chip">Butter Baby x Indomie</span>
+      <h1>Buttermie: Donat Rasa Indomie!</h1>
+      <p class="sub">Donat selembut awan ketemu gurihnya Indomie yang bikin nagih. Penasaran sama rasanya? Scroll ke bawah buat intip semua variannya!</p>
+      <a class="btn" href="menu.html?kategori=buttermie">Pesan Sekarang</a>
+    </div>
+    <img class="pic" src="images/hero.png" width="900" height="700" alt="Kotak Buttermie berisi donat lembut" onerror="this.style.display='none'">
+  </section>
+  <section class="card mascot reveal" style="--d:1">
+    <p>Gurihnya mentega, bikin susah lupa.</p>
+    <img src="images/2.png" width="600" height="450" alt="Maskot Butter Baby" onerror="this.style.display='none'">
+  </section>
+  <section class="card price reveal" style="--d:2"><small>Mulai dari</small><span class="n">Rp40.000</span><small>Pesan via WhatsApp</small></section>
+
+  <!-- BLOK 2: MANFAAT (3 judul pendek + 1 kalimat terukur, maks 25 kata) -->
+  <h2 class="sec reveal">Kenapa Harus Buttermie?</h2>
+  <article class="card feat reveal" style="--d:0"><div class="ic" aria-hidden="true">✨</div><h3>Lumer di Setiap Gigitan</h3><p>Tekstur donat super lembut berpadu bumbu Indomie yang gurih—sekali coba langsung jadi comfort food barumu.</p></article>
+  <article class="card feat reveal" style="--d:1"><div class="ic" aria-hidden="true">🔥</div><h3>Varian Unik &amp; Anti-Mainstream</h3><p>Dari Buttermie Rendang sampai Buttermie Internet, semuanya diracik spesial buat kamu yang suka eksplor rasa.</p></article>
+  <article class="card feat reveal" style="--d:2"><div class="ic" aria-hidden="true">⚡</div><h3>Checkout Sat-Set Tanpa Ribet</h3><p>Tinggal pilih menu, atur jam ambil, dan kirim pesanan langsung ke WhatsApp dalam hitungan detik.</p></article>
+
+  <!-- HARGA -->
+  <section class="card harga reveal" id="harga">
+    <h2>Top Menu Buttermie</h2>
+    <ul class="plist">
+      <li><span>Buttermie Rendang</span><b>Rp49.000</b></li>
+      <li><span>Buttermie Internet</span><b>Rp44.000</b></li>
+    </ul>
+    <a class="btn light" href="menu.html?kategori=buttermie">Pesan Sekarang</a>
+  </section>
+
+  <section class="card band reveal"><span class="blob b1" aria-hidden="true"></span><span class="blob b2" aria-hidden="true"></span><p class="disp">Gurihnya <span class="hl">Indomie</span>, lembutnya <span class="hl2">Butter Baby</span>.</p><small>Buttermie. Camilan ikonik dari dimensi lain.</small></section>
+
+  <!-- BLOK 3: BUKTI (isi dengan testimoni ASLI seizin pemberi; jangan mengarang) -->
+  <h2 class="sec reveal" id="ulasan">Kata Mereka yang Udah Coba</h2>
+  <div class="rev reveal">
+    <div class="rev-list" id="revList"></div>
+    <form class="card rev-form" id="revForm" novalidate>
+      <div class="rf-head"><h3>Spill Ulasanmu</h3><p>Ceritain pengalamanmu nyobain Buttermie. Ulasanmu langsung tampil di atas!</p></div>
+      <div class="rf-fields">
+        <div class="f"><label for="rvNama">Nama</label><input id="rvNama" maxlength="40" placeholder="Nama panggilan"></div>
+        <div class="f"><label for="rvKota">Kota (opsional)</label><input id="rvKota" maxlength="40" placeholder="Jakarta"></div>
+        <div class="f wide"><label for="rvStar">Rating</label><select id="rvStar"><option value="5">★★★★★ (5)</option><option value="4">★★★★☆ (4)</option><option value="3">★★★☆☆ (3)</option><option value="2">★★☆☆☆ (2)</option><option value="1">★☆☆☆☆ (1)</option></select></div>
+        <div class="f wide"><label for="rvTeks">Ulasan</label><textarea id="rvTeks" rows="3" maxlength="300" placeholder="Tulis jujur seberapa nagih rasanya"></textarea></div>
+      </div>
+      <div class="rf-act"><button class="btn" type="submit">Kirim Ulasan</button><p class="rv-msg" id="rvMsg" role="status"></p></div>
+    </form>
+  </div>
+
+  <!-- BLOK 4: TINDAKAN (apa yang terjadi setelah submit + teks tombol = CTA iklan) -->
+  <section class="card act reveal" id="pesan">
+    <h2>Amankan Buttermie-mu Sekarang</h2>
+    <ol class="steps">
+      <li><b>Pilih Menu Favorit</b><span>Buka halaman menu dan tap "+ Tambah" di varian incaranmu.</span></li>
+      <li><b>Cek Keranjang</b><span>Atur jumlah, isi nama, dan pilih jam pengambilan yang paling pas.</span></li>
+      <li><b>Kirim ke WhatsApp</b><span>Pesanan langsung masuk ke admin Butter Baby, lalu kamu diarahkan ke halaman konfirmasi.</span></li>
+    </ol>
+    <a class="btn" href="menu.html?kategori=buttermie">Pesan Sekarang</a>
+  </section>
+
+  <!-- BLOK 5: FAQ -->
+  <section class="card faq reveal">
+    <h2>Pertanyaan yang Sering Ditanyain</h2>
+    <details><summary><span>Gimana cara pesan Buttermie?</span></summary><p>Tinggal klik "Pesan Sekarang", pilih varian yang kamu mau, buka keranjang, lalu klik "Pesan via WhatsApp". Format pesananmu otomatis rapi di chat!</p></details>
+    <details><summary><span>Sistem pembayarannya lewat apa aja?</span></summary><p>Super fleksibel! Bisa bayar pakai QRIS, transfer bank (BCA/Mandiri), e-wallet (GoPay, OVO, Dana), atau bayar langsung pas ambil di gerai.</p></details>
+    <details><summary><span>Bisa atur jam pengambilan sesuai jadwal?</span></summary><p>Bisa banget. Di keranjang tinggal pilih "Sekarang" atau "Atur jam", lalu tentukan jam pickup yang paling cocok sama agendamu.</p></details>
+    <details><summary><span>Varian Buttermie apa aja dan harganya mulai berapa?</span></summary><p>Harga mulai Rp40.000 dengan minimal pesan 1 item. Ada 3 varian kolaborasi spesial: Buttermie Rendang, Buttermie Internet, dan Buttermie Night Time Cravings.</p></details>
+    <details><summary><span>Lokasi gerai Butter Baby di mana &amp; buka jam berapa?</span></summary><p>Gerai utama ada di Pasaraya Blok M (Jakarta Selatan), Central Park Mall (Jakarta Barat), dan Bandara Soekarno-Hatta Terminal 3. Cek jam buka terbaru di Instagram @butterbabyindonesia.</p></details>
+  </section>
+ </div>
+</main>
+<footer class="foot"><div class="wrap">
+  <div class="foot-grid">
+    <div class="fcol brand"><b class="disp">Butter Baby</b><p>Camilan ikonik dari dimensi lain. Kolaborasi Buttermie x Indomie.</p><p>Daisy Agency</p></div>
+    <div class="fcol"><h3>Kontak</h3><ul>
+      <li><span class="fi" aria-hidden="true">📍</span><span>Pasaraya Blok M, Jl. Iskandarsyah II, Melawai, Kebayoran Baru, Jakarta Selatan 12160</span></li>
+      <li><span class="fi" aria-hidden="true">📞</span><span>085893999716</span></li>
+      <li><span class="fi" aria-hidden="true">✉️</span><span>hello@butterbaby.co</span></li>
+      <li><span class="fi" aria-hidden="true">📷</span><a href="https://instagram.com/butterbabyindonesia" target="_blank" rel="noopener">@butterbabyindonesia</a></li>
+    </ul></div>
+    <div class="fcol"><h3>Gerai Butter Baby</h3><ul>
+      <li><span class="fi" aria-hidden="true">⭐</span><span><b>Blok M</b><br>Pasaraya Blok M, Jakarta Selatan</span></li>
+      <li><span class="fi" aria-hidden="true">🛍️</span><span><b>Central Park Mall</b><br>Jakarta Barat</span></li>
+      <li><span class="fi" aria-hidden="true">✈️</span><span><b>Bandara Soekarno-Hatta</b><br>Terminal 3</span></li>
+    </ul><p class="note">Jam buka &amp; info terbaru: cek Instagram kami.</p></div>
+    <div class="fcol"><h3>Informasi</h3><ul>
+      <li><a href="kebijakan-privasi.html">Kebijakan Privasi</a></li>
+      <li><a href="syarat-ketentuan.html">Syarat &amp; Ketentuan</a></li>
+    </ul></div>
+  </div>
+  <p class="legal">____</p>
+</div></footer>
+<script src="main.js"></script>
+</body></html>

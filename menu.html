@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="id"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Menu – Butter Baby</title>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<nav class="nav">
+  <img src="images/logo.png" alt="Butter Baby" onerror="this.replaceWith('Butter Baby')">
+  <div class="links"><a href="index.html">Beranda</a><a class="active" href="menu.html">Menu</a></div>
+  <a class="btn" href="#tabs" id="orderNow">Order Now</a>
+</nav>
+<main class="wrap">
+  <div class="mh"><h1>Pilih donatmu</h1><p><span id="count"></span> menu, tinggal tambah ke keranjang.</p>
+  <div class="tabs" id="tabs"></div></div>
+  <div class="grid" id="grid"></div>
+</main>
+<button class="bar" id="bar" aria-label="Buka keranjang"><span><b id="bi">0 item</b><small>Butter Baby</small></span><span class="t" id="bt">Rp0</span></button>
+<div class="ov" id="ov" role="dialog" aria-modal="true"><div class="sheet">
+  <header><h2 class="disp">Keranjang</h2><button class="x" id="x" aria-label="Tutup">✕</button></header>
+  <div id="lines"></div><div class="warn" id="warn"></div>
+  <label for="nama">Nama pemesan</label><input id="nama" placeholder="Nama kamu">
+  <label for="telp">No. WhatsApp (opsional)</label><input id="telp" type="tel" placeholder="08xxxxxxxxxx">
+  <label>Waktu pickup</label>
+  <div class="seg"><button id="now" class="on" type="button">Sekarang</button><button id="at" type="button">Atur jam</button></div>
+  <input id="jam" type="time" style="display:none;margin-top:.6rem">
+  <label for="cat">Catatan (opsional)</label><textarea id="cat" rows="2"></textarea>
+  <div class="sum"><span>Total</span><span id="total">Rp0</span></div>
+  <button class="btn wa" id="wa">Pesan via WhatsApp</button>
+  <button class="clear" id="clear">Kosongkan</button>
+</div></div>
+<script src="app.js"></script>
+</body></html>
